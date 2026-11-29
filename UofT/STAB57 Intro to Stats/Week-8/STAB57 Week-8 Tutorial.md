@@ -1,4 +1,4 @@
-# Week-9 Tutorial
+# Week-8 Tutorial
 $$
 f(x) = \frac{\lambda^{3}}{2} X^{2} e^{-\lambda X} \quad, \quad X>0
 $$
