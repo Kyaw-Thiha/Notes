@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UofT/STAB57 Intro to Stats/Week-9/STAB57 Week-9.md",
-                "mode": "preview",
+                "file": "UofT/STAB57 Intro to Stats/Week-10/STAB57 Week-10.md",
+                "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "STAB57 Week-9"
+              "title": "STAB57 Week-10"
             }
           }
         ],
@@ -189,17 +189,24 @@
   },
   "active": "1d2d820754c6b533",
   "lastOpenFiles": [
+    "UofT/STAB57 Intro to Stats/Week-10/Highest Posterior Density (HPD).md",
+    "UofT/STAB57 Intro to Stats/Week-10/STAB57 Week-10.md",
+    "UofT/STAB57 Intro to Stats/Week-10/Credible Interval (Region).md",
+    "UofT/STAB57 Intro to Stats/Week-10/Non-Informative Prior.md",
+    "UofT/STAB57 Intro to Stats/Week-10/Bayesian Inference.md",
+    "UofT/STAB57 Intro to Stats/Week-10/STAB57 Week-10 Tutorial.md",
+    "UofT/STAB57 Intro to Stats/Week-10/Conjugate Prior.md",
+    "UofT/STAB57 Intro to Stats/Week-11/STAB57 Week-11.md",
+    "UofT/STAB57 Intro to Stats/Week-10/Improper Prior.md",
+    "UofT/STAB57 Intro to Stats/Week-9/STAB57 Week-9.md",
     "UofT/STAB57 Intro to Stats/Week-9/Goodness of Fit Test.md",
     "UofT/STAB57 Intro to Stats/Week-9/Likelihood Ratio Test (LRT).md",
-    "UofT/STAB57 Intro to Stats/Week-9/STAB57 Week-9.md",
     "UofT/STAB57 Intro to Stats/Week-9/Score Test.md",
-    "UofT/STAB57 Intro to Stats/Week-10/STAB57 Week-10.md",
     "UofT/STAB57 Intro to Stats/Week-9/Wald Test.md",
     "UofT/STAB57 Intro to Stats/Week-8/STAB57 Week-8 Tutorial.md",
     "UofT/STAB57 Intro to Stats/Week-7/STAB57 Week-7.md",
     "UofT/PHLB17 Political Philosophy/Pateman.md",
     "Robotics/CSCC85/7. Path Planning/Path Planning C85.md",
-    "UofT/STAB57 Intro to Stats/Week-11/STAB57 Week-11.md",
     "Robotics/CSCC85/7. Path Planning/Intro to Robot Learning C85.md",
     "UofT/STAB57 Intro to Stats/Week-11",
     "Classical ML/Models/PCA/Example/Finding the Orthogonal Matrix.md",
@@ -210,14 +217,7 @@
     "Classical ML/Models/PCA/Example/Perturbed Reconstruction Error.md",
     "Classical ML/Models/PCA/Example/PCA Example.md",
     "Classical ML/Models/PCA/Explained Variance Ratio.md",
-    "Classical ML/Models/PCA/Lagrange Multipliers.md",
-    "Classical ML/Models/PCA/Math Behind PCA.md",
-    "Classical ML/Models/PCA/PCA Algorithm.md",
     "UofT/STAB57 Intro to Stats/Week-10",
-    "Robotics/CSCC85/6. Computer Optimization/Code Optimization.md",
-    "UofT/B58 Computer Organization/8.Cache/Cache.md",
-    "UofT/B58 Computer Organization/8.Cache/Direct-Mapped Cache.md",
-    "UofT/B58 Computer Organization/8.Cache/Fully-Associative Cache.md",
     "Robotics/CSCC85/6. Computer Optimization",
     "UofT/STAB57 Intro to Stats/Week-9",
     "UofT/STAB57 Intro to Stats/Week-9",
