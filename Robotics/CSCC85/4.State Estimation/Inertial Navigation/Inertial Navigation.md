@@ -87,8 +87,8 @@ where
 Given the acceleration vector in global coordinate frame,
 $$
 \vec{v}_{g} (t + \delta t)
-= \vec{v}_{g} + \theta \cdot 
-(\vec{a} \ (t + \delta t) - \vec{g}_{g})
+= \vec{v}_{g} + \delta_{t} \cdot 
+(\vec{a} \ (t + \delta_{t}) - \vec{g}_{g})
 $$
 Note that 
 - We are using [[First-Order Taylor Expansion]]

@@ -21,13 +21,13 @@ $$
 Bel(x_{k}) &= p(x_{k} \ | \ x_{k-1}, \ a_{k-1}, \ x_{k}) \\[6pt]
 &= \eta \ p(z_{k}| x_{k}) \ 
 \sum_{x_{k-1}} 
-p(x_{k} \ | \ p_{x_{k-1}} \ , \ a_{k-1})
+p(x_{k} \ | \ x_{k-1} \ , \ a_{k-1})
 \ Bel(x_{k-1})
 \end{align}
 $$
 where
 - $p(z_{k} \mid x_{k})$ is the `sensor model`
-- $\sum_{x_{k-1}} \ p(x_{k} \ | \ p_{x_{k-1}} \ , \ a_{k-1}) \ Bel(x_{k-1})$ is the `motion model`. 
+- $\sum_{x_{k-1}} \ p(x_{k} \ | \ x_{k-1} \ , \ a_{k-1}) \ Bel(x_{k-1})$ is the `motion model`. 
 - $\eta$ is the `normalization constant`
 
 ### Steps Taken

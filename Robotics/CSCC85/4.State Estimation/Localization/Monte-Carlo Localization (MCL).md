@@ -24,16 +24,30 @@ $$
 
 ---
 ### $(2)$ Main Loop
-> $(2.1)$ Do an action
+> $(2.1)$ Do an action.
 > Simulate action on each particle according to the `motion model` with noise.
 > Nothing happens to $Bel_{i}(x)$
+
+$$
+\theta_{i} \leftarrow \theta_{i} + \mathcal{N}(0, \sigma^{2}_{\text{motion}})
+$$
 
 > $(2.2)$ Take sensor measurement from Robot. This is the real measurement.
 > Simulate sensor readings from each particle.
 > Check agreement, and then update $Bel_{i}(x)$.
 
-> $(2.3)$ Re-normalize
+$$w_i = p(z \mid x_{i}) =  \prod_{j=1}^{w} \mathcal{N}(e_{ij};\, 0, \sigma^2_{\text{sensor}})$$
+> where $e_{ij} = GT_{ij} - z_{j}$  is the error for particle $i$ and ray $j$, where $z_{j}$ is the ray observation.
+
+$$
+\mathrm{Bel}(x_i) \leftarrow \eta\, \mathrm{Bel}(x_i)\, w_{i}
+$$
+> $(2.3)$ Re-normalize.
 > To ensure $N$ particles probability adds up to $1$.
+
+$$
+\eta = \frac{1}{\sum^{N}_{k=1} Bel(x_{k})}
+$$
 
 ---
 ### $(3)$ Resample Particles

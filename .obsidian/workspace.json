@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UofT/STAB57 Intro to Stats/Week-11/STAB57 Week-11.md",
+                "file": "UofT/STAB57 Intro to Stats/Week-9/STAB57 Week-9.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "STAB57 Week-11"
+              "title": "STAB57 Week-9"
             }
           }
         ],
@@ -95,8 +95,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 206.5,
-    "collapsed": true
+    "width": 206.5
   },
   "right": {
     "id": "9581b2d08254f066",
@@ -190,10 +189,19 @@
   },
   "active": "1d2d820754c6b533",
   "lastOpenFiles": [
-    "Robotics/CSCC85/7. Path Planning/Intro to Robot Learning C85.md",
-    "UofT/STAB57 Intro to Stats/Week-11/STAB57 Week-11.md",
-    "UofT/STAB57 Intro to Stats/Week-11",
+    "UofT/STAB57 Intro to Stats/Week-9/Goodness of Fit Test.md",
+    "UofT/STAB57 Intro to Stats/Week-9/Likelihood Ratio Test (LRT).md",
+    "UofT/STAB57 Intro to Stats/Week-9/STAB57 Week-9.md",
+    "UofT/STAB57 Intro to Stats/Week-9/Score Test.md",
+    "UofT/STAB57 Intro to Stats/Week-10/STAB57 Week-10.md",
+    "UofT/STAB57 Intro to Stats/Week-9/Wald Test.md",
+    "UofT/STAB57 Intro to Stats/Week-8/STAB57 Week-8 Tutorial.md",
+    "UofT/STAB57 Intro to Stats/Week-7/STAB57 Week-7.md",
+    "UofT/PHLB17 Political Philosophy/Pateman.md",
     "Robotics/CSCC85/7. Path Planning/Path Planning C85.md",
+    "UofT/STAB57 Intro to Stats/Week-11/STAB57 Week-11.md",
+    "Robotics/CSCC85/7. Path Planning/Intro to Robot Learning C85.md",
+    "UofT/STAB57 Intro to Stats/Week-11",
     "Classical ML/Models/PCA/Example/Finding the Orthogonal Matrix.md",
     "Robotics/CSCC85/7. Path Planning",
     "Classical ML/Models/PCA/Example/Eigenstructure of Symmetric Matrices.md",
@@ -205,21 +213,12 @@
     "Classical ML/Models/PCA/Lagrange Multipliers.md",
     "Classical ML/Models/PCA/Math Behind PCA.md",
     "Classical ML/Models/PCA/PCA Algorithm.md",
-    "UofT/PHLB17 Political Philosophy/Pateman.md",
-    "UofT/STAB57 Intro to Stats/Week-10/STAB57 Week-10.md",
-    "UofT/STAB57 Intro to Stats/Week-9/STAB57 Week-9 Tutorial.md",
     "UofT/STAB57 Intro to Stats/Week-10",
     "Robotics/CSCC85/6. Computer Optimization/Code Optimization.md",
     "UofT/B58 Computer Organization/8.Cache/Cache.md",
     "UofT/B58 Computer Organization/8.Cache/Direct-Mapped Cache.md",
     "UofT/B58 Computer Organization/8.Cache/Fully-Associative Cache.md",
-    "UofT/B58 Computer Organization/8.Cache/N-Way Set Associative Cache.md",
-    "UofT/B58 Computer Organization/7.Memory/Dynamic RAM(DRAM).md",
-    "UofT/B58 Computer Organization/7.Memory/Static RAM(SRAM).md",
-    "UofT/C73 Algorithms Design/CSCC73 Course.md",
     "Robotics/CSCC85/6. Computer Optimization",
-    "UofT/PHLB17 Political Philosophy/Rawls-2.md",
-    "UofT/PHLB17 Political Philosophy/Rawls (Social Contract Theory).md",
     "UofT/STAB57 Intro to Stats/Week-9",
     "UofT/STAB57 Intro to Stats/Week-9",
     "Robotics/CSCC85/5. FSM",
