@@ -21,13 +21,13 @@ Modern CPUs have crunchy ALU $\leftarrow$ A large no. of computation units
 - address
 - logical operation units
 
+---
+### Instruction Level Parallelism
 This gives use instruction level parallelism.
 We should leave this optimization to the compiler, since they are hardware specific.
 
 ---
 ## Pipelining
-
----
 ### Idea
 Clock Cycle: Heat and power limits its performance. So, our optimization can't be faster than slowest step of pipeline.
 
@@ -46,6 +46,10 @@ c = b * 2
 ```
 
 Here, `b = a + 3` needs to wait until result of `a = x + 5` is done.
+
+We can solve this by 
+- removing dependency
+- keep those dependent variables far from each other
 
 ---
 ### Conditional Branches
@@ -69,6 +73,9 @@ But this prediction unit can still make mistake, and thus choose the wrong branc
 RAM is usually made of either capacitors-based, or transistor-based (flip-flops). And these capacitors take time to charge up $\frac{1}{T}$, and this is the source of most slowness.
 
 So, we implement the Cache as transistor flip-flops memory right inside the CPUs.
+
+- SRAM: Flip-Flop
+- DRAM: Capacitor
 
 ---
 ### Cache Organization

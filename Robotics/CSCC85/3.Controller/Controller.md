@@ -156,7 +156,7 @@ This is the simplest [[Controller|controller]] which try to push the state towar
 
 ### PID Controller
 This is a controller that uses the `error`, the `integral over past error`, and the `change in error`.
-[[PID Controller|Read More]]
+[[PID Controller (C85 Notes)|Read More]]
 
 ---
 ### LQR Controller
@@ -176,6 +176,6 @@ This is the controller that optimizes a quadratic cost function
 ## See Also
 - [Paco's Notes](https://www.cs.utoronto.ca/~strider/docs/C85_Controllers.pdf)
 - [[Bang-Bang Controller]]
-- [[PID Controller]]
+- [[PID Controller (C85 Notes)]]
 - [[LQR Controller]]
 - [[MPC Controller]]

@@ -44,9 +44,9 @@ where
 Note that this does not have a sort of dampening effect.
 
 In the car example, the controller should apply the accelerator more strongly if current velocity is far away from desired reference, but be more gentle as it approaches the reference.
-To achieve this, we need to use [[PID Controller]].
+To achieve this, we need to use [[PID Controller (C85 Notes)]].
 
 ---
 ## See Also
 - [[Controller]]
-- [[PID Controller]]
+- [[PID Controller (C85 Notes)]]

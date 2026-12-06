@@ -191,5 +191,5 @@ This is the `Algebraic Riccati Equation (ARE)`
 ## See Also
 - [[Controller]]
 - [[Bang-Bang Controller]]
-- [[PID Controller]]
+- [[PID Controller (C85 Notes)]]
 - [[MPC Controller]]

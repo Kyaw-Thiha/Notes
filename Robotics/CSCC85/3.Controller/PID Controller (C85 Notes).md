@@ -1,7 +1,7 @@
-# PID Controller
+# PID Controller 
 #robotics/controller/pid 
 
-[[PID Controller|PID Controller]] is a controller that uses $3$ terms:
+[[PID Controller (C85 Notes)|PID Controller (C85 Notes)]] is a controller that uses $3$ terms:
 - `Error`
 - `Sum of previous T error values`
 - `Difference between error and previous error`
