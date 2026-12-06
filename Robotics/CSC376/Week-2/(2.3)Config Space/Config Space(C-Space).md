@@ -6,6 +6,20 @@ The [[Config Space(C-Space)|C-space]] is the set of all possible positions, angl
 [[Degrees of Freedom(DOF)|Degrees of freedom]] is the dimension of the [[Degrees of Freedom(DOF)|C-Space]].
 
 ---
+## Definitions
+> **Configuration**
+> 
+> The [[Config Space(C-Space)|configuration]] of a robot is a complete specification of the position of every point of the robot.
+
+> **Degrees of Freedom(DoF)**
+> 
+> The minimum number $n$ of real-valued coordinates needed to represent the configuration is the number of [[Degrees of Freedom(DOF)|degree of freedom(DOF)]] of the robot.
+
+> **Configuration Space (C-Space)**
+> 
+> The n-dimensional space containing all possible configurations of the robot is called the [[Config Space(C-Space)|configuration space(C-Space)]].
+
+---
 ## Topology
 The [[Config Space(C-Space)|C-Space]] can have a distinct [[Topology|topology]]. 
 For example, consider a [[Degrees of Freedom(DOF)|2-DOF robot]] as follow:
