@@ -11,11 +11,18 @@ Given $X \in SE(3),$ find solutions $\theta \in \mathbb{R}^{n}$ satisfying $\tex
 > **Pieper's Criterion**
 > A 6-DOF serial arm has a closed-form solution if three consecutive joint axes intersect at a point(eg: a spherical twist) or are parallel.
 
+---
 ### Core Strategy (6-DOF)
 For a 6-DOF arm with spherical wrist
 - Compute the wrist center: $p_w = p_{target} − d_{6} · R_{target} · \hat{z}$ .
 - Solve joints $1\text{-}3$ from $p_{w}$ (positioning from wrist center).
 - Compute $R_{3}^{6} = (R_{0}^{3})^{T} \cdot R_{\text{target}}$ and extract joints $4\text{-}6$ as Euler angles.
+
+![image|500](https://notes-media.kthiha.com/Analytical-Inverse-Kinematics/b6490d5f0076f183e49c7f206083cf43.png)
+
+---
+### Spherical Wrist Strategy
+![image|500](https://notes-media.kthiha.com/Analytical-Inverse-Kinematics/176fde115c5edf5126cc7665e4d0bc80.png)
 
 ---
 ## Example-1: Planar 2R Robot

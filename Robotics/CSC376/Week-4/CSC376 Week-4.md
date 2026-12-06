@@ -14,3 +14,8 @@ e^{[\omega]\theta} = I + \sin\theta\,[\omega] + (1-\cos\theta)\,[\omega]^2 \in S
 $$
 
 ---
+## Links
+- [[Cross Product]]
+- [[Screw Axis]]
+- [[Exponential Coordinates]]
+- [[Product of Exponentials]]

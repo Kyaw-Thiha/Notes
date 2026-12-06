@@ -92,28 +92,16 @@ Example: `Rapidly Exploring Random Tree (RRT)`
 ---
 ## Properties of Robot Motion Planners
 ### Properties
-Distinguishing properties of a motion planner:
-- **Online vs. offline:** whether the plan is computed while the robot is moving or beforehand
-- **"Anytime" planning:** the planner can return a valid solution at any point and keep improving it while time remains
-- **Optimal vs. satisfactory**
-  - **Optimal:** reaches the goal and minimizes a cost function, e.g. time-optimal motion, minimum effort, maximum distance to obstacles
-  - **Satisfactory:** reaches the goal with any feasible solution, without minimizing a cost
-- **Computational complexity:** how the planner's computation scales with problem size, e.g. the number of dof ($k^n$ grid cells)
+![image|400](https://notes-media.kthiha.com/Motion-Planning/897b31750094e2c3a8aad6f7dea1ac39.png)
 
 ---
-### Planner Property
-> **Complete**
-> If a solution exists, it finds one; otherwise, it reports failure.
+### Completeness of Motion Planner 
 
-> **Semi-Complete**
-> If a solution exists, it finds one; otherwise, it may run forever.
+![image|400](https://notes-media.kthiha.com/Motion-Planning/a5ba2a9e3b1953cde4442e22a9158dff.png)
 
-> **Resolution complete**
-> If a solution exists, it finds one; otherwise, it terminates and reports that no solution within a specified resolution exists.
-
-> **Probabilistically complete**
-> If a solution exists, the probability that it will be found tends to one as the number of iterations tends to infinity.
-
-Note that the above properties are ordered in decreasing computational complexity. 
+Note that the above properties are ordered in decreasing computational complexity as follows
+$$
+\text{Complete (Highest)} \to \text{Semi-Complete} \to \text{Resolution Complete} \to \text{Probabilistically Complete}
+$$
 
 ---
