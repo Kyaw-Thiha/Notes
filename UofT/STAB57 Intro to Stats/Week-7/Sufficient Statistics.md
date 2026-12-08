@@ -21,7 +21,7 @@ $$
 
 ---
 ## Factorization Theorem
-$T(X_{1}, X_{2}, \dots, X_{n})$ is said to be [[Sufficient Statistics|sufficient]] for $\theta$ if thhe joint probability function factors in the form 
+$T(X_{1}, X_{2}, \dots, X_{n})$ is said to be [[Sufficient Statistics|sufficient]] for $\theta$ if the joint probability function factors in the form 
 $$
 f(x_1, x_2, \ldots, x_n \mid \theta) = g\left[T(x_1, x_2, \ldots, x_n), \theta\right] \ast h(x_1, x_2, \ldots, x_n)
 $$
