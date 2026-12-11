@@ -1,4 +1,7 @@
 # CSC376  Exam Contents
+2022 Past Paper: [Paper Link](https://utoronto.scholaris.ca/server/api/core/bitstreams/cd2e2528-a309-4c5b-9949-e2e889e49473/content?authentication-token=eyJhbGciOiJIUzI1NiJ9.eyJlaWQiOiI1MjFhNzQ1ZS05OTRmLTRiNzMtOGNlNi02ZDI1YzU0M2YyMTUiLCJzZyI6WyJjNzMyZDNkNS01Mjk1LTQ0N2YtYjlkOC03MGMxM2EyNjAxYjIiLCI0OTBhZmU3MC00ZDFhLTQ1ZjUtOWRjYS1lZTBmYzU0ZDE4MDgiXSwiZXhwIjoxNzk2Nzc5ODQ2LCJhdXRoZW50aWNhdGlvbk1ldGhvZCI6InNoaWJib2xldGgifQ.P6k3SYqYXGb-fjGdpC7O5cfR7YuczVDYEXXPwtDMfTs)
+
+---
 ## Week-1
 ### Industrial Robot
 Automatically controlled, reprogrammable and multipurpose manipulator that is

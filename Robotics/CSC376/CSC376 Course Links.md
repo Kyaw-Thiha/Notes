@@ -10,6 +10,7 @@
 - [[CSC376 Week-10|Week-10 (Visual Servoing & Camera)]]
 - [[CSC376 Week-11|Week-11 (Redundancy & Null Space)]]
 - [[CSC376 Exam Contents]]
+- [[CSC376 Exam Notes]]
 
 ---
 ## Resources

@@ -104,4 +104,9 @@ $$
 \text{Complete (Highest)} \to \text{Semi-Complete} \to \text{Resolution Complete} \to \text{Probabilistically Complete}
 $$
 
+You can read more at
+- [[Complete Path Planner]]
+- [[Resolution Complete Planner]]
+- [[Probabilistically Complete Planner]]
+
 ---

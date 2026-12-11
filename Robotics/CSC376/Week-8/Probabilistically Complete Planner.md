@@ -24,3 +24,11 @@
 ![image|500](https://notes-media.kthiha.com/Probabilistically-Complete-Planner/6a55e84f250a201b32b4325a28b7d801.png)
 
 ---
+## Algorithms Comparism
+### PRM
+![image|500](https://notes-media.kthiha.com/Probabilistically-Complete-Planner/b2df4c587266060055af1f993bb2c572.png)
+
+### RRT
+![image|500](https://notes-media.kthiha.com/Probabilistically-Complete-Planner/6ecbab4d5d4fa252d8b0573751c21d5d.png)
+
+---

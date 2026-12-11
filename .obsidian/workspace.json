@@ -4,35 +4,21 @@
     "type": "split",
     "children": [
       {
-        "id": "b719884153722bf7",
+        "id": "65b577c37cae87db",
         "type": "tabs",
         "children": [
           {
-            "id": "617d3e8182c14808",
+            "id": "8306499c53a62e71",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "UofT/STAB57 Intro to Stats/STAB57 Exam Notes.md",
+                "file": "UofT/C73 Algorithms Design/12.Approximation/Approximate k-Centre.md",
                 "mode": "preview",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "STAB57 Exam Notes"
-            }
-          },
-          {
-            "id": "1d2d820754c6b533",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "UofT/STAB57 Intro to Stats/Week-12/STAB57 Week-12 Tutorial.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "STAB57 Week-12 Tutorial"
+              "title": "Approximate k-Centre"
             }
           }
         ]
@@ -69,7 +55,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "bellman error",
+                "query": "",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -186,44 +172,44 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "617d3e8182c14808",
+  "active": "8306499c53a62e71",
   "lastOpenFiles": [
-    "UofT/STAB57 Intro to Stats/Week-7/Sufficient Statistics.md",
-    "UofT/STAB57 Intro to Stats/STAB57 Exam Notes.md",
-    "UofT/STAB57 Intro to Stats/Week-6/STAB57 Week-6 Tutorial.md",
-    "UofT/STAB57 Intro to Stats/Week-6/STAB57 Week-6.md",
-    "UofT/STAB57 Intro to Stats/Week-12/STAB57 Week-12 Tutorial.md",
-    "UofT/PHLB17 Political Philosophy/Marx.md",
-    "Robotics/CSC376/CSC376 Course Links.md",
-    "Robotics/CSC376/Week-2/CSC376 Week-2.md",
-    "Robotics/CSC376/CSC376 Exam Contents.md",
-    "Robotics/CSC376/Week-4/CSC376 Week-4.md",
-    "Robotics/CSC376/Week-4/CSC376 Week-4 Lab.md",
-    "Robotics/CSC376/Week-2/(2.2)DOF of Robot/Joint.md",
-    "Robotics/CSC376/Week-2/(2.2)DOF of Robot/Grubler's Formula.md",
-    "Robotics/CSC376/Week-6/Analytical Inverse Kinematics.md",
-    "Robotics/CSC376/Week-6/Numerical Inverse Kinematics.md",
-    "Robotics/CSC376/Week-6/Inverse Kinematics.md",
-    "Robotics/CSC376/Week-8/Probabilistically Complete Planner.md",
-    "Robotics/CSC376/Week-8/Resolution Complete Planner.md",
-    "Robotics/CSC376/Week-3/CSC376 Week-3.md",
-    "Robotics/CSC376/Week-5/CSC376 Week-5.md",
-    "Robotics/CSC376/Week-5/CSC376 Week-5 Tutorial.md",
-    "Robotics/CSC376/Week-5/Manipulability Ellipsoid.md",
-    "Robotics/CSC376/Week-5/Kinematic Singularity.md",
-    "Robotics/CSC376/Week-5/Velocity Kinematics.md",
-    "Robotics/CSC376/Week-5/Robot Jacobian.md",
-    "Robotics/CSC376/Week-6/CSC376 Week-6.md",
+    "6-Dijkstra.zip",
+    "UofT/C73 Algorithms Design/12.Approximation/Approximate Max Cut.md",
+    "UofT/C73 Algorithms Design/12.Approximation/Approximate Metric TSP.md",
+    "UofT/C73 Algorithms Design/12.Approximation/Knapsack PTAS.md",
+    "UofT/C73 Algorithms Design/12.Approximation/C73 sth.md",
+    "UofT/C73 Algorithms Design/11.Approximation/Minimum Makespan.md",
+    "UofT/C73 Algorithms Design/11.Approximation/Approximation Algorithms.md",
+    "UofT/C73 Algorithms Design/11.Approximation/Approximate Vertex Cover.md",
+    "UofT/C73 Algorithms Design/11.Approximation/Approximate Set Cover.md",
+    "UofT/C73 Algorithms Design/8.Max Flow/Maximum Flow Problem.md",
+    "UofT/C73 Algorithms Design/12.Approximation/Approximate k-Centre.md",
+    "UofT/C73 Algorithms Design/6.Shortest Path/Dijkstra.md",
+    "UofT/C73 Algorithms Design/8.Max Flow/Ford-Fulkerson Algorithm.md",
+    "12-Approximation-Algorithms-II.zip",
+    "UofT/C73 Algorithms Design/10.Linear Programming/Geometry of Linear Programs.md",
+    "UofT/C73 Algorithms Design/8.Max Flow/Max-Flow Min-Cut Theorem.md",
+    "UofT/C73 Algorithms Design/11.Approximation",
+    "UofT/C73 Algorithms Design/7.Negative Edge/Johnson Algorithm.md",
+    "11-Approximation-Algorithms.zip",
+    "UofT/C73 Algorithms Design/7.Negative Edge/Floyd-Warshall.md",
+    "UofT/C73 Algorithms Design/10.Linear Programming/Shortest Paths as LP.md",
+    "UofT/C73 Algorithms Design/10.Linear Programming/Reductions to LP.md",
+    "UofT/C73 Algorithms Design/10.Linear Programming/Linear Programming.md",
+    "UofT/C73 Algorithms Design/10.Linear Programming/LP Algorithms.md",
+    "UofT/C73 Algorithms Design/10.Linear Programming/Integer Linear Programming.md",
+    "UofT/C73 Algorithms Design/9.Flow/Bipartite Vertex Cover.md",
+    "UofT/C73 Algorithms Design/10.Linear Programming",
+    "UofT/C73 Algorithms Design/9.Flow/Bipartite Matching.md",
+    "UofT/C73 Algorithms Design/9.Flow/Edge-Disjoint Paths.md",
+    "UofT/C73 Algorithms Design/9.Flow/Menger's Theorem.md",
+    "10-Linear-Programming.zip",
+    "9-Flow-Applications.zip",
+    "UofT/C73 Algorithms Design/8.Max Flow",
+    "Untitled",
     "Robotics/CSC376/Week-11",
     "Robotics/CSC376/Week-10",
-    "Robotics/CSC376/Week-9/Untitled",
-    "Robotics/CSC376/Week-9",
-    "UofT/C73 Algorithms Design/12.",
-    "UofT/STAB57 Intro to Stats/Week-12",
-    "UofT/STAB57 Intro to Stats/Week-11",
-    "Robotics/CSCC85/7. Path Planning",
-    "UofT/STAB57 Intro to Stats/Week-10",
-    "Robotics/CSCC85/6. Computer Optimization",
     "Untitled.canvas",
     "Robotics/CSCC85/1.Fault Tolerance/attachments/Pasted image 20251223165433.png",
     "Robotics/CSCC85/1.Fault Tolerance/attachments/Pasted image 20251223171512.png",
