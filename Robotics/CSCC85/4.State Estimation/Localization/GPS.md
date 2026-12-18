@@ -7,14 +7,14 @@
 ---
 ## How GPS Works
 
-`Forming the sphere`
+### Forming the sphere
 1. Each GPS Satellite emits a signal with information about the satellite's `position and timestamp`. 
 2. The GPS receiver calculates the `time-of-travel` from the GPS satellite using the timestamp data.
 3. Time of travel is used to compute the `distance` to the satellite. 
    The receiver must be somewhere on a `sphere` centered at the satellite, whose radius is the computed distance.
 
 ---
-`Trilateration`
+### Trilateration
 Trilateration is core mechanism in GPS to determine the location.
 
 As outlined above, the `distance sphere` for each of the satellite is computed from `time-of-travel`.
@@ -34,7 +34,7 @@ This process can be visualized as
 
 
 ---
-`Limitations`
+### Limitations
 - Earth is not a perfect sphere, so it does not have a uniformly distributed mass.
   This causes gravitational variations, leading to imperfect ellipsoid satellite orbit.
   The satellite clock is affected by these `height variations`.

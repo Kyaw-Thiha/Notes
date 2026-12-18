@@ -1,11 +1,11 @@
 # LQR Controller
 #robotics/controller/lqr  
-`Linear Quadratic Regulator (LQR)` controller that minimizes quadratic cost function to balances state error and control effort.
+[[LQR Controller|Linear Quadratic Regulator (LQR) Controller]] minimizes quadratic cost function to balances state error and control effort.
 
 ![LQR Controller|500](https://www.mathworks.com/discovery/optimal-control/_jcr_content/mainParsys/columns_1092544956/d9ef23e9-01a7-49fe-9313-4c76fcdedf14/image_copy_copy.adapt.full.medium.jpg/1765106504795.jpg)
 
 ---
-`Linear State-Space System`
+## Linear State-Space System
 Recall from [[Controller]] that the linear state system is represented as
 $$
 \dot{x} = Ax + Bu
@@ -16,8 +16,8 @@ where
 - $A$ and $B$ are `system matrices`
 
 ---
-`Cost Function`
-`LQR` minimizes the [[Loss Function|quadratic cost function]]:
+### Cost Function
+[[LQR Controller|LQR]] minimizes the [[Loss Function|quadratic cost function]]:
 $$
 J = \int^{\infty}_{0} (x^T Q x + u^T R u) \ dt
 $$

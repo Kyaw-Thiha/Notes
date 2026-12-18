@@ -15,7 +15,7 @@
 
 ---
 ## Key Summaries
-- `Kalman Filter` is a powerful estimator for state variables in a dynamic system.
+- [[Kalman Filter]] is a powerful estimator for state variables in a dynamic system.
 - Relies on a `linear model` to predict state variable values
 - Performs an adjustment based on `sensor measurments`
 - This adjustment takes into account the `uncertainties` in the system and the sensor measurements.

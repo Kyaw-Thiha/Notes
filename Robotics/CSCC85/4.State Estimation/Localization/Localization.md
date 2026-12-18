@@ -1,6 +1,6 @@
 # Localization
 #robotics/localization
-`Localization` is a process to help robotics system estimate their precise state in a complex environment.
+[[Localization]] is a process to help robotics system estimate their precise state in a complex environment.
 
 ![Localization|500](https://www.exyn.com/hs-fs/hubfs/robot-wakes-up.gif?length=700&name=robot-wakes-up.gif)
 

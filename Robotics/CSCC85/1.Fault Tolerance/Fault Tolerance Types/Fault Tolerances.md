@@ -26,13 +26,13 @@ To decide how to use these readings, we can implement a `voting module`, which c
 ## Software Fault Tolerance
 Robotics software has to be able to detect and compensate for faults, handle errornous input, and be bug-free.
 
-`Categorizing Failure Modes`
+### Categorizing Failure Modes
 Analyze and detail the specifications of the system, before listing and categorising the failure modes.
 
-`N-Version Programming`
+### N-Version Programming
 Have $N$ different teams implement the system independantly, then vote on the result.
 
-`Consistency Checking`
+### Consistency Checking
 Check for consistency of sensor readings, immediate results, and system outputs by
 1. Forming a `model` to predict immediate future state, given current state and input readings.
 2. Using `alternative sensors`

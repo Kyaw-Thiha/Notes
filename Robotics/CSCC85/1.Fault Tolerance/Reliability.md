@@ -12,7 +12,7 @@ Mainly used for systems where
   E.g: Planetary exploration robots
 
 ---
-### Measuring Reliability
+## Measuring Reliability
 We can use [[Reliability|success tree]] and [[Reliability|failure tree]] to measure the reliability of a system.
 
 [[Reliability|Success Tree]] 
@@ -22,24 +22,53 @@ Logical model that shows how component-level successes combine to determine over
 Logical model that shows how component-level failures combine to determine overall system success.
 
 ---
-`How to Measure`
+## Exponential Reliability Function
+We can define our [[Reliability|reliability function]] and [[Reliability|failure probability]] as
+$$
+R(t) = R_{0} \ e^{-\lambda t} \qquad \qquad F(t) = 1 - R_{0} \ e^{-\lambda t}
+$$
+where $\lambda$ is the decay rate and $R_{0}=1$ is start reliability.
+
+---
+### Series Setup
+For components that are connected in series(ie with bad redundancy), we get
+$$
+\begin{align}
+R(t) 
+&= R(t_{1}) + \dots R(t_{n}) \\[6pt]
+&= e^{-(\lambda_{1} + \dots + \lambda_{n})t} 
+\end{align}
+$$
+
+---
+### Parallel Setup
+For components that are connected in parallel(ie with good redundancy), we get
+$$
+\begin{align}
+R(t)  
+&= 1 - (1-R_{1})(1-R_{2})\dots(1-R_{n}) \\[6pt]
+\end{align}
+$$
+
+
+---
+## How to Measure
 The system is decomposed into different levels of components
 - Basic Events: Component-level Failures/Successes
 - Intermediate Events: Subsystem Outcomes
 - Top Event: Overall outcome of the system
 
-At each level, the component's outcomes probability can be represented using `logic gates` like:
-- `OR Gate`
+At each level, the component's outcomes probability can be represented using logic gates like:
+- **OR Gate**
   E.g: Robot stops if motor fails OR battery fails
-- `AND Gate`
+- **AND Gate**
   E.g: Localization fails only if lidar AND odometry fail
-- `k-out-of-n Gate`
+- **k-out-of-n Gate**
   E.g: 2-out-of-3 range sensors required
 
 ---
 ## Increasing Reliability
-Use redundancy! 
-But the reason why we don't overdo redundancy is because
+Use redundancy!  But the reason why we don't overdo redundancy is because
 - cost
 - power
 - space

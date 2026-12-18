@@ -38,10 +38,11 @@ where
 - Renormalize
 
 ---
-`Motion Model`
+### Motion Model
 Note that since the actions of the robot is noisy, all combinations of $(\text{previous state, action})$ need to be taken into account.
 
-`Normalization`
+---
+### Normalization
 Normalization has to be applied after `each` $\text{sensing / action}$ step.
 $$
 \eta = \frac{1}{\sum_{x} \ Bel(x)}

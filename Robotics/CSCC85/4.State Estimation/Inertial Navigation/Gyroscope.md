@@ -6,7 +6,7 @@
 
 It is used in [[Inertial Navigation]]
 
-`Mechanism`
+## Mechanism
 - Contains either rotating mass or oscillating component.
 - When rotating, orientation rotate away from the plane.
 - A mass rotating on the plane will resist that change.

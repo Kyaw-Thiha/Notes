@@ -26,12 +26,11 @@ Note that compared to [[LQR Controller]], the states and control input are repre
 
 ---
 ## Finite-Horizon Optimal Control Problem
-
-`Finite-Horizon Prediction`
+### Finite-Horizon Prediction
 At an arbitrary step $k$, `MPC` predicts state vectors $\{ x_{k}, x_{k+1}, \dots, x_{N} \}$, as well as their corresponding control inputs $\{ u_{k}, u_{k+1}, \dots, u_{N} \}$.
 
-`Cost Function`
-`MPC` minimizes the following cost function
+### Cost Function
+[[MPC Controller|MPC]] minimizes the following cost function
 $$
 J = \sum^{N-1}_{k=0} 
 (x_{k}^T Q x_{k} + u_{k}^T R u_{k})
@@ -44,8 +43,8 @@ where
 - $R$ is the `aggressive control penalizing matrix`
 - $Q_{f}$ is the `terminal error cost`
 
-`Constraints`
-In `MPC`, we can explicitly define 
+### Constraints
+In [[MPC Controller|MPC]], we can explicitly define 
 - State Constraints:  $x_{min} \leq x_{k} \leq x_{max}$ 
   $(\ \text{E.g: Robot Joint Angle Limits, Drone Altitude Limits} \ )$
 - Control Constraints: $u_{min} \leq u_{k} \leq u_{max}$ 

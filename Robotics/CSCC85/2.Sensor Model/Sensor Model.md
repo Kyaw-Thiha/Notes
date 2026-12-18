@@ -41,7 +41,7 @@ where
 - $r(k)$ is `correct signal` value (undistorted, noise-free) 
 - $n(k)$ is the `noise term`
 
-`Reasonable Assumptions`
+### Reasonable Assumptions
 - Noise values are `uncorrelated`.
   Noise component for $s(j)$ does not depends on $s(k)$
 - Noise is `zero-mean`.
@@ -64,15 +64,14 @@ where
 	- sampling distortion
 
 ---
-`Noise Removal`
+## Noise Removal
 
 Using the reasonable assumptions above, we have $2$ main methods for noise removal
 1. `Averaging Multiple Readings`
 2. `Local Smoothing (Linear Filtering / Convolution)`
 
 ---
-`Denoising Categorical/Discrete Measurements`
-
+### Denoising Categorical/Discrete Measurements
 Since neither the signal nor added value is not real-valued, averaging does not work.
 Instead, we take the `median` /`mode` of the multiple readings.
 

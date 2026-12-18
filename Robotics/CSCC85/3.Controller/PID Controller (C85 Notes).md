@@ -13,6 +13,8 @@ The 3 components are
 - `Integral`: $k_{p}$ $\times$ $\int e(t) \ dt$
 - `Derivative`: $k_{d}$ $\times$ $\frac{d}{dt} e(t)$
 
+You can also see [[PID Controller|notes here]].
+
 ---
 ## P-Controller
 This control the value by a proportional change to error only.
@@ -85,7 +87,7 @@ Hence,
 - `D-Term` $u_{d}$ will provide a control input with opposite sign to $u_{p}$ (since the error is decreasing)
 - Since $| \ \text{diff} \ | > |\text{err|}$, $u_{d}$ can dampen, cancel or counter-act the effects of $u_{p}$
 
-`Limitation`
+### Limitation
 On some situations, PD controller can achieve equilibrium at a state value that is close to reference, but actually zero.
 
 To fix this, we use the `PID Controller.`
@@ -123,7 +125,7 @@ $$
 
 ### Limitation
 The optimum constants need to be found empirically.
-Badly tuned PID controller will result in
+Badly tuned [[PID Controller (C85 Notes)|PID Controller]] will result in
 - Failure to converge the system towards reference
 - Oscillate too much
 - Or be very slow to converge to referece

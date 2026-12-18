@@ -13,7 +13,7 @@ where
 - $n(k)$ is the `noise term`
 
 ---
-`Reasonable Assumptions`
+## Reasonable Assumptions
 - Noise values are `uncorrelated`.
   Noise component for $s(j)$ does not depends on $s(k)$
 - Noise is `zero-mean`.
@@ -37,7 +37,7 @@ This is best used when
 - we have `multiple redundant sensors` reading the same quantity 
 - or we have a sensor which have `relatively fast read-rate` with respect to the speed of change of signal.
 
-`Proof`
+#### Proof
 The sensor can be modelled as $s(k) = r(k) + n(k)$.
 Averaging the readings, we get
 $$
@@ -64,19 +64,17 @@ So, `temporal/spatial proximity` is used to average out the noise.
 
 > **Note**: This process unavoidably destroy some information present in the original signal.
 
-`Using Filters`
-
+#### Using Filters
 ![Filters|300](https://miro.medium.com/1*tvgDlagu7Tm7q7Y2Y6Gs0g.png)
-We can use filters like `Gaussian filter` to remove noise from the signal.
 
+We can use filters like `Gaussian filter` to remove noise from the signal.
 ![Denoising using filters|400](https://miro.medium.com/v2/resize:fit:700/1*0Wnbc_ydlhNZs3weYHuhfg.png)
 
 Note that `Sample Averaging` is better than using filters.
 So when we are unable to provide multiple readings of a slow moving signal, we can consider `Weighted Averaging`.
 
 ---
-
-`Linear Filter & Convolution`
+#### Linear Filter & Convolution
 
 Weighted averaging on a signal can be done by applying a `linear filter` to the signal.
 The mathematical operation performed is called a `convolution`.

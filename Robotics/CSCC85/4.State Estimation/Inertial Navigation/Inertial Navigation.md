@@ -30,15 +30,14 @@ From the acceleration data provided by sensor,
 ## Coordinate Frames
 To determine robot's orientation, we need two coordinate frames
 > **Global Coordinate Frame**
-> Describes position and orientation of robot as well as its environment $w.r.t$ predefined point chosen as origin
+> Describes position and orientation of robot as well as its environment $w.r.t$ predefined point chosen as origin.
 
 > **Body Coordinate Frame**
-> Consists of central location (center of robot), and direction of coordinate axes aligned with robot's body
+> Consists of central location (center of robot), and direction of coordinate axes aligned with robot's body.
 
 ---
 ### Orientation
-`Orientation Conversion`
-For orientation conversion,
+First, we convert the orientation from local to global coordinate system
 $$
 \vec{g} = C \ . \ \vec{b}
 $$
