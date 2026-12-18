@@ -1,5 +1,5 @@
 # Control Unit
-[[Control Unit]] is essentially a giant [[Finite State Machine]] synchronized to system-wide signals ([[Clocked SR Latch|clock]], `restn`).
+[[Control Unit]] is essentially a giant [[Finite State Machine (Circuit)]] synchronized to system-wide signals ([[Clocked SR Latch|clock]], `restn`).
 
 ![|250](https://cdn1.byjus.com/wp-content/uploads/2022/05/introduction-to-control-unit-1.png)
 
@@ -16,6 +16,6 @@ Some architecture also output a `done signal` when the computation is complete.
 ---
 ## See Also 
 - [[Arithmetic Logic Unit (ALU)]]
-- [[Finite State Machine]]
+- [[Finite State Machine (Circuit)]]
 - [[Register]]
 - [[Multiplexer]]

@@ -1,9 +1,9 @@
 # Finite State Machine
-A [[Finite State Machine|finite state machine]] is an abstract model that captures the operation of a [[Sequential Circuit|sequential circuit]].
+A [[Finite State Machine (Circuit)|finite state machine]] is an abstract model that captures the operation of a [[Sequential Circuit|sequential circuit]].
 
 It can be defined by
 - A finite set of `states`
-- A finite set of `transitions` between states, triggered by inputs to the [[Finite State Machine|state machine]]
+- A finite set of `transitions` between states, triggered by inputs to the [[Finite State Machine (Circuit)|state machine]]
 - `Output values` that are associated with each state or each transition depending on the machine.
 - `Start` and `end state` of a machine.
 
@@ -21,7 +21,7 @@ On each clock tick, the circuit transitions from one state to the next, based on
 
 ---
 ## State Table
-The [[Finite State Machine|state table]] helps illustrate how the states of the circuit change with various input values.
+The [[Finite State Machine (Circuit)|state table]] helps illustrate how the states of the circuit change with various input values.
 ![image|150](https://notes-media.kthiha.com/Finite-State-Machine/4c782a07801a77795ced9300af9773bb.png)
 Note that transitions are understood to take place on the clock ticks.
 
@@ -31,11 +31,11 @@ Note that [[Flip-Flop|flip-flop]] values are both inputs and outputs of circuit 
 
 ---
 ## FSM Design
-The design steps for a [[Finite State Machine|finite state machine]] are:
-- draw the [[Finite State Machine|state diagram]]
-- derive the [[Finite State Machine|state table]] from the [[Finite State Machine|state diagram]]
+The design steps for a [[Finite State Machine (Circuit)|finite state machine]] are:
+- draw the [[Finite State Machine (Circuit)|state diagram]]
+- derive the [[Finite State Machine (Circuit)|state table]] from the [[Finite State Machine (Circuit)|state diagram]]
 - assign [[Flip-Flop|flip-flop configuration]] to each state
-- redraw [[Finite State Machine|state table]] with [[Flip-Flop|flip-flop values]]
+- redraw [[Finite State Machine (Circuit)|state table]] with [[Flip-Flop|flip-flop values]]
 - derive combinational circuit for output and for each [[Flip-Flop|flip-flop input]]
 
 ---
@@ -54,8 +54,8 @@ Transitions between states are indicated by the values on the transition arrows.
 ---
 #### Step-2: State Table
 ![image|150](https://notes-media.kthiha.com/Finite-State-Machine/e0192f542fef07774d79b37862cfad6b.png)
-Make sure the [[Finite State Machine|state table]] lists
-- all states in the [[Finite State Machine|state diagram]]
+Make sure the [[Finite State Machine (Circuit)|state table]] lists
+- all states in the [[Finite State Machine (Circuit)|state diagram]]
 - all possible inputs at that state
 
 ---
@@ -72,7 +72,7 @@ In this case, we need to store $8$ states.
 ![image|100](https://notes-media.kthiha.com/Finite-State-Machine/6bde0f14327de37092ba8520cf6e8914.png)
 Hence, we need $8 \text{ states} = \log_{2} 8 \text{ flip-flops} = 3 \text{ flip-flops}$.
 
-For now, we shall assign a [[Flip-Flop|flip-flop]] to each digit of the state names in the [[Finite State Machine|FSM]] & [[Finite State Machine|state table]].
+For now, we shall assign a [[Flip-Flop|flip-flop]] to each digit of the state names in the [[Finite State Machine (Circuit)|FSM]] & [[Finite State Machine (Circuit)|state table]].
 ![image|250](https://notes-media.kthiha.com/Finite-State-Machine/ae4fb3268b9ab0ed997fb199127d96c0.png)
 
 ---
@@ -97,17 +97,17 @@ Based on these [[Karnaugh Map(K-Map)|K-Maps]], we get this circuit
 
 ---
 ## Moore Machine vs Mealy Machine
-There are two ways to derive the circuitry needed for the output values of the [[Finite State Machine|state machine]]:
+There are two ways to derive the circuitry needed for the output values of the [[Finite State Machine (Circuit)|state machine]]:
 - `Moore Machine`
-  The output of [[Finite State Machine|FSM]] depends solely on the current state.
+  The output of [[Finite State Machine (Circuit)|FSM]] depends solely on the current state.
   (based on entry actions.)
 - `Mealy Machine`
-  - The output of the [[Finite State Machine|FSM]] depends on the state and the input. (based on input actions)
+  - The output of the [[Finite State Machine (Circuit)|FSM]] depends on the state and the input. (based on input actions)
   - Being in state $X$ can result in different outputs, depending on the input that causes that state.
 
 ---
 ## Timing and State Assignments Issue
-If a recognizer is in state `011`, and gets a `0` as input, it moves to `110` as per the [[Finite State Machine|state machine]].
+If a recognizer is in state `011`, and gets a `0` as input, it moves to `110` as per the [[Finite State Machine (Circuit)|state machine]].
 ![image|150](https://notes-media.kthiha.com/Finite-State-Machine/4bd76daf4a5cc2f25a5b41e35366365f.png)
 - First and last digits should change same time but they can't.
 - If first [[Flip-Flop|flip-flop]] changes first, the state will change to `111`.
@@ -116,6 +116,6 @@ If a recognizer is in state `011`, and gets a `0` as input, it moves to `110` as
 
 ### Solutions
 - Whenever possible, make [[Flip-Flop|flip-flop]] assignments such that neighbouring states differ by at most one [[Flip-Flop|flip-flop]] value.
-- If the intermediate states are unused in the [[Finite State Machine|state diagram]], you can set the output for these states to provide the output you need.
+- If the intermediate states are unused in the [[Finite State Machine (Circuit)|state diagram]], you can set the output for these states to provide the output you need.
 
 ---

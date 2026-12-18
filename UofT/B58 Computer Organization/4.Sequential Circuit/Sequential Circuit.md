@@ -42,7 +42,7 @@ In `combinational circuits`, we
 
 In [[Sequential Circuit|sequential circuits]], we
 - first state the desired behavior
-- draw the [[Finite State Machine|finite state machine]]
+- draw the [[Finite State Machine (Circuit)|finite state machine]]
 - build circuit with [[Flip-Flop|flip-flops]]
 
 ---
