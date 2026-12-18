@@ -12,8 +12,10 @@
 
 Given a flow $f$ in $\mathcal{F} = (G,s,t,c)$, the **residual graph** $G_{f}$ has the same nodes as $G$. For every edge $(u,v) \in G$:
 
-- **Forward edge** $(u,v)$ with residual capacity $c(u,v) - f(u,v)$, if this is $> 0$. _How much more we can push._
-- **Backward edge** $(v,u)$ with residual capacity $f(u,v)$, if this is $> 0$. _How much we can undo._
+- **Forward edge** $(u,v)$ with residual capacity $c(u,v) - f(u,v)$, if this is $> 0$. 
+  _How much more we can push._
+- **Backward edge** $(v,u)$ with residual capacity $f(u,v)$, if this is $> 0$. 
+  _How much we can undo._
 
 ![image|500](https://notes-media.kthiha.com/Ford-Fulkerson-Algorithm/b6b0a678a3deffaebe4d2fec80115f5f.png)
 

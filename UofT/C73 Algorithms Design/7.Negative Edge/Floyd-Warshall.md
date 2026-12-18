@@ -11,7 +11,7 @@ It is a [[Dynamic Programming|DP]] algorithm that "unlocks" one node at a time a
 ## Formal Definition
 
 > **Input**: Directed graph $G=(V,E)$ with nodes $V = [1\dots n]$, weights $wt: E \to \mathbb{Z}$, no negative-weight cycles (for now).  
-> **Output**: $\Delta(i,j) = $ weight of a shortest $i \to j$ path ($\infty$ if none), $\forall i,j \in V$.
+> **Output**: $\Delta(i,j) =$ weight of a shortest $i \to j$ path ($\infty$ if none), $\forall i,j \in V$.
 
 ### i → j path
 

@@ -53,8 +53,14 @@ MaxDisjointPaths(G, s, t):
 
 ```python
 FlowDecomposition(f):                     # simplified
-	if every f(e) = 0: return (∅, ∅)
-	start u0 := s if some f(s,u) > 0, else any node with outgoing flow
+	if every f(e) = 0: 
+		return (∅, ∅)
+	
+	if some f(s,u) > 0
+		start u0 := s  
+	else 
+		any node with outgoing flow
+		
 	walk π from u0, always taking an edge with f > 0, until:
 		(1) reach t     → π is a path:  b := min f on π; subtract b along π;
 		                   recurse; add (π, b) to Paths
