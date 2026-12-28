@@ -6,11 +6,11 @@
     "emojiStyle": "twemoji",
     "iconColor": null,
     "recentlyUsedIcons": [
+      "LiBriefcaseBusiness",
       "LiExperiment",
       "LiSchool",
       "LiBookImage",
-      "LiGamepad2",
-      "LiBot"
+      "LiGamepad2"
     ],
     "recentlyUsedIconsSize": 5,
     "rules": [],
@@ -65,5 +65,6 @@
   "UofT": {
     "iconName": "LiSchool",
     "iconColor": "#7982fb"
-  }
+  },
+  "Entrepreneurship": "LiBriefcaseBusiness"
 }

@@ -13,15 +13,36 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Robotics/CSCC85/7. Path Planning/Path Planning C85.md",
+                "file": "UofT/PHLB17 Political Philosophy/Charles Mills (Racial Contract).md",
                 "mode": "preview",
-                "source": false
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Path Planning C85"
+              "title": "Charles Mills (Racial Contract)"
+            }
+          },
+          {
+            "id": "f9f2afc04de73232",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "Entrepreneurship/Fall in Love with the Problem, Not the Solution/1. Fall in Love with the Problem, Not the Solution.md",
+                "mode": "preview",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "1. Fall in Love with the Problem, Not the Solution"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -80,7 +101,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 206.5
+    "width": 206.5,
+    "collapsed": true
   },
   "right": {
     "id": "9581b2d08254f066",
@@ -172,18 +194,28 @@
       "obsidian-excalidraw-plugin:New drawing": false
     }
   },
-  "active": "8306499c53a62e71",
+  "active": "f9f2afc04de73232",
   "lastOpenFiles": [
-    "Robotics/CSCC85/6. Computer Optimization/Code Optimization.md",
-    "Robotics/CSCC85/5. FSM/Real-Time Programming.md",
-    "Robotics/CSCC85/5. FSM/Finite State Machine.md",
+    "World Model Distillation for Detect-Track-Predict.md",
+    "Entrepreneurship/Fall in Love with the Problem, Not the Solution/1. Fall in Love with the Problem, Not the Solution.md",
+    "Entrepreneurship/Fall in Love with the Problem, Not the Solution",
+    "Entrepreneurship",
+    "UofT/PHLB17 Political Philosophy/Charles Mills (Racial Contract).md",
+    "UofT/CSCD84 Artificial Intelligence/1.Search Problems",
+    "UofT/CSCD84 Artificial Intelligence",
+    "UofT/PHLB17 Political Philosophy/Pateman.md",
+    "UofT/PHLB17 Political Philosophy/Rousseau.md",
     "Robotics/CSCC85/4.State Estimation/Localization/Monte-Carlo Localization (MCL).md",
-    "Robotics/CSCC85/4.State Estimation/Localization/Localization.md",
     "Robotics/CSCC85/4.State Estimation/Localization/Histogram Localization.md",
     "Robotics/CSCC85/4.State Estimation/Localization/GPS.md",
-    "Robotics/CSCC85/C85 Exam Notes.md",
     "Robotics/CSCC85/4.State Estimation/Kalman Filter/Kalman Filter (Linear).md",
     "Robotics/CSCC85/4.State Estimation/Kalman Filter/Kalman Filter.md",
+    "Robotics/CSCC85/6. Computer Optimization/Code Optimization.md",
+    "Robotics/CSCC85/7. Path Planning/Path Planning C85.md",
+    "Robotics/CSCC85/5. FSM/Real-Time Programming.md",
+    "Robotics/CSCC85/5. FSM/Finite State Machine.md",
+    "Robotics/CSCC85/4.State Estimation/Localization/Localization.md",
+    "Robotics/CSCC85/C85 Exam Notes.md",
     "Robotics/CSCC85/4.State Estimation/Inertial Navigation/Inertial Navigation.md",
     "Robotics/CSCC85/4.State Estimation/Inertial Navigation/Gyroscope.md",
     "Robotics/CSCC85/4.State Estimation/Inertial Navigation/Accelerometer.md",
@@ -194,22 +226,12 @@
     "Robotics/CSCC85/3.Controller/LQR Controller.md",
     "Robotics/CSCC85/3.Controller/Dynamical Systems.md",
     "Robotics/CSCC85/3.Controller/Controller.md",
-    "Robotics/CSCC85/2.Sensor Model/Sensor Noise.md",
-    "Robotics/CSCC85/2.Sensor Model/Sensor Model.md",
-    "Robotics/CSCC85/2.Sensor Model/Sensor.md",
-    "Robotics/CSCC85/2.Sensor Model/Sensing Process.md",
-    "Robotics/CSCC85/2.Sensor Model/Frequency Analysis.md",
-    "Robotics/CSCC85/2.Sensor Model/Fourier Analysis.md",
     "UofT/PHLB17 Political Philosophy/Marx",
     "UofT/PHLB17 Political Philosophy/Mill",
     "6-Dijkstra.zip",
     "12-Approximation-Algorithms-II.zip",
     "UofT/C73 Algorithms Design/11.Approximation",
     "11-Approximation-Algorithms.zip",
-    "UofT/C73 Algorithms Design/10.Linear Programming",
-    "10-Linear-Programming.zip",
-    "9-Flow-Applications.zip",
-    "UofT/C73 Algorithms Design/8.Max Flow",
     "Untitled.canvas",
     "Robotics/CSCC85/1.Fault Tolerance/attachments/Pasted image 20251223165433.png",
     "Robotics/CSCC85/1.Fault Tolerance/attachments/Pasted image 20251223171512.png",
